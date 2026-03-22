@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Username 用户名",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "xl7GMIpLfUutAL7PJKgZMg",
+  "Reference": "QlclqkDhhEefwSw-inj6Og/xl7GMIpLfUutAL7PJKgZMg",
+  "ParentRef": "QlclqkDhhEefwSw-inj6Og/OPIoClU3v0qSJ7rSQXfWDA",
+  "Created": "2026-03-21T11:23:29.5920609Z",
+  "Updated": "2026-03-21T11:23:29.5920609Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

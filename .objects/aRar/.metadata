@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Product 商品",
+  "Type": "App",
+  "Id": "aRarMEDIS0a3_x-VrWxVSw",
+  "Reference": "QlclqkDhhEefwSw-inj6Og/aRarMEDIS0a3_x-VrWxVSw",
+  "Created": "2026-03-21T11:45:57.7756785Z",
+  "Updated": "2026-03-21T11:45:57.7756785Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

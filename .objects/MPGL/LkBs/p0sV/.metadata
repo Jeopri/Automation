@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Lark",
+  "Type": "Screen",
+  "Id": "p0sVYNmH8UGrV8XbYUFF6A",
+  "Reference": "QlclqkDhhEefwSw-inj6Og/p0sVYNmH8UGrV8XbYUFF6A",
+  "ParentRef": "QlclqkDhhEefwSw-inj6Og/LkBsGFn8XU2k5N5XJgvGPg",
+  "Created": "2026-03-21T11:47:03.5815542Z",
+  "Updated": "2026-03-21T11:47:03.5815542Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

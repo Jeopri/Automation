@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sB_81foTKkeZjksLLDoCIA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/controlpanel.php" DesignTimeRectangle="478, 375, 36, 36" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='wrap' tag='IMG' /&gt;" Guid="8c34976a-2e63-4199-9de1-d80d7a9f4283" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Control Panel 控制板面' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d0254c05b44ecdd38e7e1f8c00bcfadb.jpg" xmlns="">0fyvuHYDtwkK3BBBP1x3VRw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

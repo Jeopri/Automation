@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Product 商品",
+  "Type": "Screen",
+  "Id": "G6krzrYOMUKEgHZXn3yqzw",
+  "Reference": "QlclqkDhhEefwSw-inj6Og/G6krzrYOMUKEgHZXn3yqzw",
+  "ParentRef": "QlclqkDhhEefwSw-inj6Og/jvLqDIUgMEe_zMtoC0IoGw",
+  "Created": "2026-03-21T11:45:57.8533528Z",
+  "Updated": "2026-03-21T11:45:57.8533528Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

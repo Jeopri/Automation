@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="O7NN2ghoxkSerETk6CrMMA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="867, 1015, 36, 26" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='messenger-chat' role='document' /&gt;&lt;ctrl role='push button' matching:role='fuzzy' fuzzylevel:role='0.0' aastate='focusable, opaque' matching:aastate='fuzzy' fuzzylevel:aastate='0.0' idx='53' /&gt;" Guid="04f100b3-f70b-42c0-9ab4-c7307007c991" ScopeSelectorArgument="&lt;wnd app='lark.exe' cls='Chrome_WidgetWin_1' title='Lark' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="a9c958210e853f0967d342faf6d15bf6.jpg" xmlns="">0ohB0SEBIh0-EAmyDTuqQsg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

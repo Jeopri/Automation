@@ -1,0 +1,14 @@
+﻿{
+  "Name": "push button(2)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "tcwEqsiDE0OhqU6hqHojSQ",
+  "Reference": "QlclqkDhhEefwSw-inj6Og/tcwEqsiDE0OhqU6hqHojSQ",
+  "ParentRef": "QlclqkDhhEefwSw-inj6Og/p0sVYNmH8UGrV8XbYUFF6A",
+  "Created": "2026-03-21T11:57:20.5339469Z",
+  "Updated": "2026-03-21T11:57:20.5339469Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

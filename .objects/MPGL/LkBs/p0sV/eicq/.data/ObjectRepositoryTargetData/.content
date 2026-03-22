@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="LloFWbctZk-Tg1WbgiVeKg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="507, 983, 413, 22" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='messenger-chat' role='document' /&gt;&lt;ctrl idx='93' role='grouping' matching:role='fuzzy' fuzzylevel:role='0.0' aastate='editable, opaque' matching:aastate='fuzzy' fuzzylevel:aastate='0.0' text='Message yourself to keep a memo​​​' matching:text='fuzzy' fuzzylevel:text='0.0' /&gt;" Guid="2b96232e-fbf3-4253-81f7-218e0bbee30c" ScopeSelectorArgument="&lt;wnd app='lark.exe' cls='Chrome_WidgetWin_1' title='Lark' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="4de14c6c545b4f727c114cfc4e85f925.jpg" xmlns="">0AiMsdaP-tUG4f2ohybYNkg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

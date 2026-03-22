@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4e9Jh6lfbUOoQhn-DqUFfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/productlist.php" DesignTimeRectangle="1184, 556, 84, 26" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl id='btnSearch' tableRow='1' tag='INPUT' /&gt;" Guid="5d12034d-de88-4072-a244-448f7867fe5d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Product List 商品列表' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="bbb59977045b35d89757f8e1ecedfa80.jpg" xmlns="">0GGp4yMm0g0-P8nWc0QGalg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

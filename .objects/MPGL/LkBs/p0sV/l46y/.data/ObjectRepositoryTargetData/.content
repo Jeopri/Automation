@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="flgSTl6xRUalIS9WVKFucA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="507, 983, 413, 22" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='messenger-chat' role='document' /&gt;&lt;ctrl idx='93' role='grouping' matching:role='fuzzy' fuzzylevel:role='0.0' aastate='editable, opaque' matching:aastate='fuzzy' fuzzylevel:aastate='0.0' text='131100000058​​​' matching:text='fuzzy' fuzzylevel:text='0.0' /&gt;" Guid="067ea0b0-2f6b-4668-ab1d-90919647dd47" ScopeSelectorArgument="&lt;wnd app='lark.exe' cls='Chrome_WidgetWin_1' title='Lark' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="6d536c3dfb961e0e16cb5ee0d93b8533.jpg" xmlns="">0gNqPHStWQ0GQJHTJAF5Sww</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">KeyboardShortcut</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

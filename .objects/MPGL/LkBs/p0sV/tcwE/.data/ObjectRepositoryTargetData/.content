@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7fdJcypC6UWkIPH37Zx0mw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1673, 771, 36, 26" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='messenger-chat' role='document' /&gt;&lt;ctrl role='push button' /&gt;" Guid="ca05a086-48e8-41e7-a30d-4a6c7d588359" ScopeSelectorArgument="&lt;wnd app='lark.exe' cls='Chrome_WidgetWin_1' title='Lark' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="09f4c4a592f5eb1829cabef7c29864a4.jpg" xmlns="">0FsepGhTuGECHR3nZc8zdMA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Hover</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8qALETg0vU6p9V5osAjZxg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="196, 217, 256, 44" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='messenger' role='document' /&gt;&lt;ctrl idx='143' role='grouping' /&gt;" Guid="5618a1e2-a0d4-498c-aa9c-d7f2e9071b38" ScopeSelectorArgument="&lt;wnd app='lark.exe' cls='Chrome_WidgetWin_1' title='Lark' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="b879b6bb8eb3a2a4d49efb0dbd1703b7.jpg" xmlns="">0GZcH3KVfu0quKuPrc1QYbg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

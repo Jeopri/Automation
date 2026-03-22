@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Search String 搜索",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "wJd7cH8pFkWvcpH5QLEv1Q",
+  "Reference": "QlclqkDhhEefwSw-inj6Og/wJd7cH8pFkWvcpH5QLEv1Q",
+  "ParentRef": "QlclqkDhhEefwSw-inj6Og/OPIoClU3v0qSJ7rSQXfWDA",
+  "Created": "2026-03-21T11:32:15.9561546Z",
+  "Updated": "2026-03-21T11:32:15.9561546Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

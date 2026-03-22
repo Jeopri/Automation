@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Message yourself to kee…",
+  "Type": "Element",
+  "Id": "eicqo3BsvUqCoMLphN-C_Q",
+  "Reference": "QlclqkDhhEefwSw-inj6Og/eicqo3BsvUqCoMLphN-C_Q",
+  "ParentRef": "QlclqkDhhEefwSw-inj6Og/p0sVYNmH8UGrV8XbYUFF6A",
+  "Created": "2026-03-21T11:49:00.8180541Z",
+  "Updated": "2026-03-21T11:49:00.8180541Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

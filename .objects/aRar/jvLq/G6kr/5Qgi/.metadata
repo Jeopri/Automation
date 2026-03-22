@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Barcode 条码",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "5Qgi3W3LdkeV6PeQQySgaA",
+  "Reference": "QlclqkDhhEefwSw-inj6Og/5Qgi3W3LdkeV6PeQQySgaA",
+  "ParentRef": "QlclqkDhhEefwSw-inj6Og/G6krzrYOMUKEgHZXn3yqzw",
+  "Created": "2026-03-21T11:46:35.981514Z",
+  "Updated": "2026-03-21T11:46:35.981514Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
